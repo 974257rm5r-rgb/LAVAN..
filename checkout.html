@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>الدفع | LAVAN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <a href="index.html" class="logo">LAVAN</a>
+    <nav>
+        <a href="index.html">الرئيسية</a>
+        <a href="cart.html">السلة</a>
+    </nav>
+</header>
+
+<section class="page-title">
+    <h1>إتمام الطلب</h1>
+    <p>أدخلي بيانات التوصيل</p>
+</section>
+
+<form class="checkout-box" onsubmit="finishOrder(event)">
+
+    <input type="text" placeholder="الاسم الكامل" required>
+
+    <input type="tel" placeholder="رقم الجوال" required>
+
+    <input type="text" placeholder="المدينة" required>
+
+    <input type="text" placeholder="العنوان" required>
+
+    <button type="submit">تأكيد الطلب</button>
+
+</form>
+
+<script src="script.js"></script>
+
+<script>
+function finishOrder(event) {
+    event.preventDefault();
+
+    alert("تم تسجيل طلبك التجريبي بنجاح ❤️");
+
+    localStorage.removeItem("cart");
+
+    window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>

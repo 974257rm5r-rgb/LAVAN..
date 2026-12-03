@@ -1,0 +1,8 @@
+lavan-perfumes/
+│
+├── index.html
+├── women.html
+├── men.html
+├── cart.html
+├── style.css
+└── app.js
